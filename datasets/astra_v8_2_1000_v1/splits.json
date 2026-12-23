@@ -1,0 +1,5015 @@
+{
+  "counts": {
+    "development": 87,
+    "test": 200,
+    "train": 713
+  },
+  "folds": {
+    "C0001": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0002": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0003": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0004": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0005": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0006": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0007": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0008": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0009": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0010": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0011": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0012": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0013": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0014": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0015": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0016": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0017": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0018": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0019": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0020": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0021": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0022": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0023": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0024": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0025": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0026": {
+      "group": "C0026",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0027": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0028": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0029": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0030": {
+      "group": "C0030",
+      "split": "train",
+      "stratum": null
+    },
+    "C0031": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0032": {
+      "group": "C0032",
+      "split": "train",
+      "stratum": null
+    },
+    "C0033": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0034": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0035": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0036": {
+      "group": "C0036",
+      "split": "train",
+      "stratum": null
+    },
+    "C0037": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0038": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0039": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0040": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0041": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0042": {
+      "group": "C0042",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0043": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0044": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0045": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0046": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0047": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0048": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0049": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0050": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0051": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0052": {
+      "group": "C0052",
+      "split": "train",
+      "stratum": null
+    },
+    "C0053": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0054": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0055": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0056": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0057": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0058": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0059": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0060": {
+      "group": "C0060",
+      "split": "train",
+      "stratum": null
+    },
+    "C0061": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0062": {
+      "group": "C0062",
+      "split": "development",
+      "stratum": null
+    },
+    "C0063": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0064": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0065": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0066": {
+      "group": "C0066",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0067": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0068": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0069": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0070": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0071": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0072": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0073": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0074": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0075": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0076": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0077": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0078": {
+      "group": "C0078",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0079": {
+      "group": "C0079",
+      "split": "train",
+      "stratum": null
+    },
+    "C0080": {
+      "group": "C0080",
+      "split": "development",
+      "stratum": null
+    },
+    "C0081": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0082": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0083": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0084": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0085": {
+      "group": "C0085",
+      "split": "train",
+      "stratum": null
+    },
+    "C0086": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0087": {
+      "group": "C0087",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0088": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0089": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0090": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0091": {
+      "group": "C0078",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0092": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0093": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0094": {
+      "group": "C0094",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0095": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0096": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0097": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0098": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0099": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0100": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0101": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0102": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0103": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0104": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0105": {
+      "group": "C0105",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0106": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0107": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0108": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0109": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0110": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0111": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0112": {
+      "group": "C0036",
+      "split": "train",
+      "stratum": null
+    },
+    "C0113": {
+      "group": "C0105",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0114": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0115": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0116": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0117": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0118": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0119": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0120": {
+      "group": "C0030",
+      "split": "train",
+      "stratum": null
+    },
+    "C0121": {
+      "group": "C0121",
+      "split": "development",
+      "stratum": null
+    },
+    "C0122": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0123": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0124": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0125": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0126": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0127": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0128": {
+      "group": "C0094",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0129": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0130": {
+      "group": "C0130",
+      "split": "development",
+      "stratum": null
+    },
+    "C0131": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0132": {
+      "group": "C0066",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0133": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0134": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0135": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0136": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0137": {
+      "group": "C0026",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0138": {
+      "group": "C0138",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0139": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0140": {
+      "group": "C0140",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0141": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0142": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0143": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0144": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0145": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0146": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0147": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0148": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0149": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0150": {
+      "group": "C0150",
+      "split": "development",
+      "stratum": null
+    },
+    "C0151": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0152": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0153": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0154": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0155": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0156": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0157": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0158": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0159": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0160": {
+      "group": "C0087",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0161": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0162": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0163": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0164": {
+      "group": "C0030",
+      "split": "train",
+      "stratum": null
+    },
+    "C0165": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0166": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0167": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0168": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0169": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0170": {
+      "group": "C0170",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0171": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0172": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0173": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0174": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0175": {
+      "group": "C0175",
+      "split": "development",
+      "stratum": null
+    },
+    "C0176": {
+      "group": "C0176",
+      "split": "development",
+      "stratum": null
+    },
+    "C0177": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0178": {
+      "group": "C0105",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0179": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0180": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0181": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0182": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0183": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0184": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0185": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0186": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0187": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0188": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0189": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0190": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0191": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0192": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0193": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0194": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0195": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0196": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0197": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0198": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0199": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0200": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0201": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0202": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0203": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0204": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0205": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0206": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0207": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0208": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0209": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0210": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0211": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0212": {
+      "group": "C0212",
+      "split": "development",
+      "stratum": null
+    },
+    "C0213": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0214": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0215": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0216": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0217": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0218": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0219": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0220": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0221": {
+      "group": "C0026",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0222": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0223": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0224": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0225": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0226": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0227": {
+      "group": "C0042",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0228": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0229": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0230": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0231": {
+      "group": "C0231",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0232": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0233": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0234": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0235": {
+      "group": "C0235",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0236": {
+      "group": "C0236",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0237": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0238": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0239": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0240": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0241": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0242": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0243": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0244": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0245": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0246": {
+      "group": "C0085",
+      "split": "train",
+      "stratum": null
+    },
+    "C0247": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0248": {
+      "group": "C0036",
+      "split": "train",
+      "stratum": null
+    },
+    "C0249": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0250": {
+      "group": "C0250",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0251": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0252": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0253": {
+      "group": "C0253",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0254": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0255": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0256": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0257": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0258": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0259": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0260": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0261": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0262": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0263": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0264": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0265": {
+      "group": "C0265",
+      "split": "development",
+      "stratum": null
+    },
+    "C0266": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0267": {
+      "group": "C0236",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0268": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0269": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0270": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0271": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0272": {
+      "group": "C0236",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0273": {
+      "group": "C0060",
+      "split": "train",
+      "stratum": null
+    },
+    "C0274": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0275": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0276": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0277": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0278": {
+      "group": "C0278",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0279": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0280": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0281": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0282": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0283": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0284": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0285": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0286": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0287": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0288": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0289": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0290": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0291": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0292": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0293": {
+      "group": "C0293",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0294": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0295": {
+      "group": "C0080",
+      "split": "development",
+      "stratum": null
+    },
+    "C0296": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0297": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0298": {
+      "group": "C0176",
+      "split": "development",
+      "stratum": null
+    },
+    "C0299": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0300": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0301": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0302": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0303": {
+      "group": "C0303",
+      "split": "development",
+      "stratum": null
+    },
+    "C0304": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0305": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0306": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0307": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0308": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0309": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0310": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0311": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0312": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0313": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0314": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0315": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0316": {
+      "group": "C0138",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0317": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0318": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0319": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0320": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0321": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0322": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0323": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0324": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0325": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0326": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0327": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0328": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0329": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0330": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0331": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0332": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0333": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0334": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0335": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0336": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0337": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0338": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0339": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0340": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0341": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0342": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0343": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0344": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0345": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0346": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0347": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0348": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0349": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0350": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0351": {
+      "group": "C0094",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0352": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0353": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0354": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0355": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0356": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0357": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0358": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0359": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0360": {
+      "group": "C0085",
+      "split": "train",
+      "stratum": null
+    },
+    "C0361": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0362": {
+      "group": "C0293",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0363": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0364": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0365": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0366": {
+      "group": "C0366",
+      "split": "development",
+      "stratum": null
+    },
+    "C0367": {
+      "group": "C0235",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0368": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0369": {
+      "group": "C0250",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0370": {
+      "group": "C0370",
+      "split": "train",
+      "stratum": null
+    },
+    "C0371": {
+      "group": "C0370",
+      "split": "train",
+      "stratum": null
+    },
+    "C0372": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0373": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0374": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0375": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0376": {
+      "group": "C0231",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0377": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0378": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0379": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0380": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0381": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0382": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0383": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0384": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0385": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0386": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0387": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0388": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0389": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0390": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0391": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0392": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0393": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0394": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0395": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0396": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0397": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0398": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0399": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0400": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0401": {
+      "group": "C0140",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0402": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0403": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0404": {
+      "group": "C0231",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0405": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0406": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0407": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0408": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0409": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0410": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0411": {
+      "group": "C0411",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0412": {
+      "group": "C0412",
+      "split": "train",
+      "stratum": null
+    },
+    "C0413": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0414": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0415": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0416": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0417": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0418": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0419": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0420": {
+      "group": "C0420",
+      "split": "development",
+      "stratum": null
+    },
+    "C0421": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0422": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0423": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0424": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0425": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0426": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0427": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0428": {
+      "group": "C0080",
+      "split": "development",
+      "stratum": null
+    },
+    "C0429": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0430": {
+      "group": "C0430",
+      "split": "development",
+      "stratum": null
+    },
+    "C0431": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0432": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0433": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0434": {
+      "group": "C0434",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0435": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0436": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0437": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0438": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0439": {
+      "group": "C0434",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0440": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0441": {
+      "group": "C0441",
+      "split": "development",
+      "stratum": null
+    },
+    "C0442": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0443": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0444": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0445": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0446": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0447": {
+      "group": "C0080",
+      "split": "development",
+      "stratum": null
+    },
+    "C0448": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0449": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0450": {
+      "group": "C0450",
+      "split": "development",
+      "stratum": null
+    },
+    "C0451": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0452": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0453": {
+      "group": "C0453",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0454": {
+      "group": "C0454",
+      "split": "development",
+      "stratum": null
+    },
+    "C0455": {
+      "group": "C0278",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0456": {
+      "group": "C0366",
+      "split": "development",
+      "stratum": null
+    },
+    "C0457": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0458": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0459": {
+      "group": "C0453",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0460": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0461": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0462": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0463": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0464": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0465": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0466": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0467": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0468": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0469": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0470": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0471": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0472": {
+      "group": "C0472",
+      "split": "development",
+      "stratum": null
+    },
+    "C0473": {
+      "group": "C0253",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0474": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0475": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0476": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0477": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0478": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0479": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0480": {
+      "group": "C0480",
+      "split": "development",
+      "stratum": null
+    },
+    "C0481": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0482": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0483": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0484": {
+      "group": "C0170",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0485": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0486": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0487": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0488": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0489": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0490": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0491": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0492": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0493": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0494": {
+      "group": "C0494",
+      "split": "development",
+      "stratum": null
+    },
+    "C0495": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0496": {
+      "group": "C0078",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0497": {
+      "group": "C0236",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0498": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0499": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0500": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0501": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0502": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0503": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0504": {
+      "group": "C0370",
+      "split": "train",
+      "stratum": null
+    },
+    "C0505": {
+      "group": "C0505",
+      "split": "development",
+      "stratum": null
+    },
+    "C0506": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0507": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0508": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0509": {
+      "group": "C0085",
+      "split": "train",
+      "stratum": null
+    },
+    "C0510": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0511": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0512": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0513": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0514": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0515": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0516": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0517": {
+      "group": "C0517",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0518": {
+      "group": "C0518",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0519": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0520": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0521": {
+      "group": "C0521",
+      "split": "development",
+      "stratum": null
+    },
+    "C0522": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0523": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0524": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0525": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0526": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0527": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0528": {
+      "group": "C0528",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0529": {
+      "group": "C0529",
+      "split": "development",
+      "stratum": null
+    },
+    "C0530": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0531": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0532": {
+      "group": "C0138",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0533": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0534": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0535": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0536": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0537": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0538": {
+      "group": "C0538",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0539": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0540": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0541": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0542": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0543": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0544": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0545": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0546": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0547": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0548": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0549": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0550": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0551": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0552": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0553": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0554": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0555": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0556": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0557": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0558": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0559": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0560": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0561": {
+      "group": "C0561",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0562": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0563": {
+      "group": "C0563",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0564": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0565": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0566": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0567": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0568": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0569": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0570": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0571": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0572": {
+      "group": "C0036",
+      "split": "train",
+      "stratum": null
+    },
+    "C0573": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0574": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0575": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0576": {
+      "group": "C0235",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0577": {
+      "group": "C0105",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0578": {
+      "group": "C0578",
+      "split": "development",
+      "stratum": null
+    },
+    "C0579": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0580": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0581": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0582": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0583": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0584": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0585": {
+      "group": "C0480",
+      "split": "development",
+      "stratum": null
+    },
+    "C0586": {
+      "group": "C0080",
+      "split": "development",
+      "stratum": null
+    },
+    "C0587": {
+      "group": "C0138",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0588": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0589": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0590": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0591": {
+      "group": "C0105",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0592": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0593": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0594": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0595": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0596": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0597": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0598": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0599": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0600": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0601": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0602": {
+      "group": "C0602",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0603": {
+      "group": "C0087",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0604": {
+      "group": "C0538",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0605": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0606": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0607": {
+      "group": "C0370",
+      "split": "train",
+      "stratum": null
+    },
+    "C0608": {
+      "group": "C0412",
+      "split": "train",
+      "stratum": null
+    },
+    "C0609": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0610": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0611": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0612": {
+      "group": "C0521",
+      "split": "development",
+      "stratum": null
+    },
+    "C0613": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0614": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0615": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0616": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0617": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0618": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0619": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0620": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0621": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0622": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0623": {
+      "group": "C0042",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0624": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0625": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0626": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0627": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0628": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0629": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0630": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0631": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0632": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0633": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0634": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0635": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0636": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0637": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0638": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0639": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0640": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0641": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0642": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0643": {
+      "group": "C0602",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0644": {
+      "group": "C0026",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0645": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0646": {
+      "group": "C0646",
+      "split": "train",
+      "stratum": null
+    },
+    "C0647": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0648": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0649": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0650": {
+      "group": "C0538",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0651": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0652": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0653": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0654": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0655": {
+      "group": "C0042",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0656": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0657": {
+      "group": "C0253",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0658": {
+      "group": "C0042",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0659": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0660": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0661": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0662": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0663": {
+      "group": "C0236",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0664": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0665": {
+      "group": "C0665",
+      "split": "development",
+      "stratum": null
+    },
+    "C0666": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0667": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0668": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0669": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0670": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0671": {
+      "group": "C0087",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0672": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0673": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0674": {
+      "group": "C0066",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0675": {
+      "group": "C0030",
+      "split": "train",
+      "stratum": null
+    },
+    "C0676": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0677": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0678": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0679": {
+      "group": "C0679",
+      "split": "development",
+      "stratum": null
+    },
+    "C0680": {
+      "group": "C0680",
+      "split": "development",
+      "stratum": null
+    },
+    "C0681": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0682": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0683": {
+      "group": "C0683",
+      "split": "train",
+      "stratum": null
+    },
+    "C0684": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0685": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0686": {
+      "group": "C0683",
+      "split": "train",
+      "stratum": null
+    },
+    "C0687": {
+      "group": "C0105",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0688": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0689": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0690": {
+      "group": "C0231",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0691": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0692": {
+      "group": "C0094",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0693": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0694": {
+      "group": "C0434",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0695": {
+      "group": "C0235",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0696": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0697": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0698": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0699": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0700": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0701": {
+      "group": "C0060",
+      "split": "train",
+      "stratum": null
+    },
+    "C0702": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0703": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0704": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0705": {
+      "group": "C0705",
+      "split": "development",
+      "stratum": null
+    },
+    "C0706": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0707": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0708": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0709": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0710": {
+      "group": "C0235",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0711": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0712": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0713": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0714": {
+      "group": "C0517",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0715": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0716": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0717": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0718": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0719": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0720": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0721": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0722": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0723": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0724": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0725": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0726": {
+      "group": "C0726",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0727": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0728": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0729": {
+      "group": "C0453",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0730": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0731": {
+      "group": "C0176",
+      "split": "development",
+      "stratum": null
+    },
+    "C0732": {
+      "group": "C0434",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0733": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0734": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0735": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0736": {
+      "group": "C0212",
+      "split": "development",
+      "stratum": null
+    },
+    "C0737": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0738": {
+      "group": "C0366",
+      "split": "development",
+      "stratum": null
+    },
+    "C0739": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0740": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0741": {
+      "group": "C0741",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0742": {
+      "group": "C0087",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0743": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0744": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0745": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0746": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0747": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0748": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0749": {
+      "group": "C0749",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0750": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0751": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0752": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0753": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0754": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0755": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0756": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0757": {
+      "group": "C0538",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0758": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0759": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0760": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0761": {
+      "group": "C0079",
+      "split": "train",
+      "stratum": null
+    },
+    "C0762": {
+      "group": "C0235",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0763": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0764": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0765": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0766": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0767": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0768": {
+      "group": "C0080",
+      "split": "development",
+      "stratum": null
+    },
+    "C0769": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0770": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0771": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0772": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0773": {
+      "group": "C0773",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0774": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0775": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0776": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0777": {
+      "group": "C0278",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0778": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0779": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0780": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0781": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0782": {
+      "group": "C0235",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0783": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0784": {
+      "group": "C0138",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0785": {
+      "group": "C0785",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0786": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0787": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0788": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0789": {
+      "group": "C0066",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0790": {
+      "group": "C0030",
+      "split": "train",
+      "stratum": null
+    },
+    "C0791": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0792": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0793": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0794": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0795": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0796": {
+      "group": "C0796",
+      "split": "development",
+      "stratum": null
+    },
+    "C0797": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0798": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0799": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0800": {
+      "group": "C0412",
+      "split": "train",
+      "stratum": null
+    },
+    "C0801": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0802": {
+      "group": "C0741",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0803": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0804": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0805": {
+      "group": "C0250",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0806": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0807": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0808": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0809": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0810": {
+      "group": "C0683",
+      "split": "train",
+      "stratum": null
+    },
+    "C0811": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0812": {
+      "group": "C0150",
+      "split": "development",
+      "stratum": null
+    },
+    "C0813": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0814": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0815": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0816": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0817": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0818": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0819": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0820": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0821": {
+      "group": "C0032",
+      "split": "train",
+      "stratum": null
+    },
+    "C0822": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0823": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0824": {
+      "group": "C0150",
+      "split": "development",
+      "stratum": null
+    },
+    "C0825": {
+      "group": "C0080",
+      "split": "development",
+      "stratum": null
+    },
+    "C0826": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0827": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0828": {
+      "group": "C0016",
+      "split": "train",
+      "stratum": null
+    },
+    "C0829": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0830": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0831": {
+      "group": "C0170",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0832": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0833": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0834": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0835": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0836": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0837": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0838": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0839": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0840": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0841": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0842": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0843": {
+      "group": "C0602",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0844": {
+      "group": "C0370",
+      "split": "train",
+      "stratum": null
+    },
+    "C0845": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0846": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0847": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0848": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0849": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    },
+    "C0850": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0851": {
+      "group": "C0521",
+      "split": "development",
+      "stratum": null
+    },
+    "C0852": {
+      "group": "C0032",
+      "split": "train",
+      "stratum": null
+    },
+    "C0853": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0854": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0855": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0856": {
+      "group": "C0602",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0857": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0858": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0859": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0860": {
+      "group": "C0026",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0861": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0862": {
+      "group": "C0293",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0863": {
+      "group": "C0170",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0864": {
+      "group": "C0366",
+      "split": "development",
+      "stratum": null
+    },
+    "C0865": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0866": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0867": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0868": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0869": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0870": {
+      "group": "C0030",
+      "split": "train",
+      "stratum": null
+    },
+    "C0871": {
+      "group": "C0370",
+      "split": "train",
+      "stratum": null
+    },
+    "C0872": {
+      "group": "C0286",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0873": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0874": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0875": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0876": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0877": {
+      "group": "C0060",
+      "split": "train",
+      "stratum": null
+    },
+    "C0878": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0879": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0880": {
+      "group": "C0175",
+      "split": "development",
+      "stratum": null
+    },
+    "C0881": {
+      "group": "C0176",
+      "split": "development",
+      "stratum": null
+    },
+    "C0882": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0883": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0884": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0885": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0886": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0887": {
+      "group": "C0030",
+      "split": "train",
+      "stratum": null
+    },
+    "C0888": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0889": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0890": {
+      "group": "C0890",
+      "split": "train",
+      "stratum": null
+    },
+    "C0891": {
+      "group": "C0115",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0892": {
+      "group": "C0025",
+      "split": "train",
+      "stratum": null
+    },
+    "C0893": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0894": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0895": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0896": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0897": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0898": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0899": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0900": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0901": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0902": {
+      "group": "C0021",
+      "split": "train",
+      "stratum": null
+    },
+    "C0903": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0904": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0905": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0906": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0907": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0908": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0909": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0910": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0911": {
+      "group": "C0054",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0912": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0913": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0914": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0915": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0916": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0917": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0918": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0919": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0920": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0921": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0922": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0923": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0924": {
+      "group": "C0278",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0925": {
+      "group": "C0741",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0926": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0927": {
+      "group": "C0683",
+      "split": "train",
+      "stratum": null
+    },
+    "C0928": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0929": {
+      "group": "C0176",
+      "split": "development",
+      "stratum": null
+    },
+    "C0930": {
+      "group": "C0005",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0931": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0932": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0933": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0934": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0935": {
+      "group": "C0412",
+      "split": "train",
+      "stratum": null
+    },
+    "C0936": {
+      "group": "C0002",
+      "split": "train",
+      "stratum": null
+    },
+    "C0937": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0938": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0939": {
+      "group": "C0034",
+      "split": "train",
+      "stratum": null
+    },
+    "C0940": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0941": {
+      "group": "C0117",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0942": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0943": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0944": {
+      "group": "C0032",
+      "split": "train",
+      "stratum": null
+    },
+    "C0945": {
+      "group": "C0521",
+      "split": "development",
+      "stratum": null
+    },
+    "C0946": {
+      "group": "C0026",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0947": {
+      "group": "C0947",
+      "split": "development",
+      "stratum": null
+    },
+    "C0948": {
+      "group": "C0948",
+      "split": "development",
+      "stratum": null
+    },
+    "C0949": {
+      "group": "C0538",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0950": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0951": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0952": {
+      "group": "C0045",
+      "split": "train",
+      "stratum": null
+    },
+    "C0953": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0954": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0955": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0956": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0957": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0958": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0959": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0960": {
+      "group": "C0026",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0961": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0962": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0963": {
+      "group": "C0087",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0964": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0965": {
+      "group": "C0538",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0966": {
+      "group": "C0370",
+      "split": "train",
+      "stratum": null
+    },
+    "C0967": {
+      "group": "C0176",
+      "split": "development",
+      "stratum": null
+    },
+    "C0968": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0969": {
+      "group": "C0087",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0970": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0971": {
+      "group": "C0033",
+      "split": "train",
+      "stratum": null
+    },
+    "C0972": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0973": {
+      "group": "C0151",
+      "split": "development",
+      "stratum": null
+    },
+    "C0974": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0975": {
+      "group": "C0075",
+      "split": "train",
+      "stratum": null
+    },
+    "C0976": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0977": {
+      "group": "C0006",
+      "split": "train",
+      "stratum": null
+    },
+    "C0978": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0979": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0980": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0981": {
+      "group": "C0212",
+      "split": "development",
+      "stratum": null
+    },
+    "C0982": {
+      "group": "C0646",
+      "split": "train",
+      "stratum": null
+    },
+    "C0983": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0984": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0985": {
+      "group": "C0004",
+      "split": "train",
+      "stratum": null
+    },
+    "C0986": {
+      "group": "C0683",
+      "split": "train",
+      "stratum": null
+    },
+    "C0987": {
+      "group": "C0412",
+      "split": "train",
+      "stratum": null
+    },
+    "C0988": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0989": {
+      "group": "C0003",
+      "split": "train",
+      "stratum": null
+    },
+    "C0990": {
+      "group": "C0015",
+      "split": "train",
+      "stratum": null
+    },
+    "C0991": {
+      "group": "C0008",
+      "split": "train",
+      "stratum": null
+    },
+    "C0992": {
+      "group": "C0013",
+      "split": "train",
+      "stratum": null
+    },
+    "C0993": {
+      "group": "C0538",
+      "split": "test",
+      "stratum": "unseen_lab"
+    },
+    "C0994": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0995": {
+      "group": "C0099",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0996": {
+      "group": "C0032",
+      "split": "train",
+      "stratum": null
+    },
+    "C0997": {
+      "group": "C0010",
+      "split": "test",
+      "stratum": "unseen_collection_or_task_at_lab"
+    },
+    "C0998": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C0999": {
+      "group": "C0001",
+      "split": "train",
+      "stratum": null
+    },
+    "C1000": {
+      "group": "C0007",
+      "split": "development",
+      "stratum": null
+    }
+  },
+  "heldout_labs": [
+    "UW_REAL",
+    "UofT_RVL"
+  ],
+  "seed": 20261118,
+  "source_manifest_sha256": "bd13bbcd53e06b0de6160810feea7b6386e17c9808ed12e229de249eefb0c1dd"
+}

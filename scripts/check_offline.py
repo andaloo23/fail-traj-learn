@@ -11,7 +11,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SCOPES = ("annotate", "distill", "tacc")
+SCOPES = ("distill", "tacc", "tacc/qwen38_v3")
 
 
 def cases(suite):

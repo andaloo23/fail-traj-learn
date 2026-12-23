@@ -1,62 +1,40 @@
 # fail-traj-learn
 
-Pipelines for labeling real robot videos and distilling failure annotations into
-vision-language students. New labeling, distillation, and evaluation use **real
-OopsieData**. Teacher annotations are proposals for human review, not ground truth.
+Pipelines for labeling real robot videos (**OopsieData**) and distilling failure annotations into vision-language students on TACC. Teacher annotations are proposals for human review, not ground truth.
 
-Start with the [OopsieData pipeline](docs/oopsie_distillation.md). The
-[documentation index](docs/README.md) separates versioned labeling protocols,
-distillation recipes and evaluation.
+## Active stack
 
-| Task | Guide |
+| Task | Entry point / Guide |
 | --- | --- |
-| Prepare, collect, review, and export OopsieData labels | [OopsieData pipeline](docs/oopsie_distillation.md) |
-| Review the prepared Corral Astra pilot | [Rich failure V8.2](docs/corral_astra_rich_failure_v8_2.md) |
-| Reproduce the Sol V8.1 collection | [500-episode collection](docs/oopsie_rich_failure_v8_1_500_batch.md) |
-| Review binary segmentation protocols | [V9.1 twelve-episode pilot](docs/oopsie_binary_v9_1_twelve.md) |
-| Inspect student recipes and evaluation | [Recipe study](docs/oopsie_distillation_recipe_study_v1.md), [local execution](docs/oopsie_distillation_local_sequential_v1.md), [TACC copies](docs/oopsie_distillation_tacc_replicates_v2.md) |
-| Run the FLORA labeling/evaluation baseline | [FLORA runbook](docs/flora_tacc.md) |
-| Review historical prompt comparisons | [Atomic annotation guide](scripts/annotate/README.md), [review pack](REVIEW.md) |
+| **Student distillation & eval (TACC Qwen3.8-27B v3)** | [Qwen3.8-27B TACC v3](docs/qwen38_tacc_v3.md), `scripts/tacc/qwen38_v3/` |
+| **Connect to TACC Lonestar6** | `scripts/tacc/connect_tacc.sh`, `scripts/tacc/probe.sh` |
+| **Frozen 1,000-episode Astra V8.2 dataset & splits** | [Dataset README](datasets/astra_v8_2_1000_v1/README.md), `datasets/astra_v8_2_1000_v1/splits.json` |
+| **Authoritative labeling prompt & runner (Rich V8.2)** | [Rich failure V8.2](docs/corral_astra_rich_failure_v8_2.md), `scripts/annotate/prompts/rich_failure_v8_2.md`, `scripts/distill/corral_astra_v8_2.py` |
+| **1,000-episode carryforward batch labeling** | [Carryforward batch v3](docs/corral_astra_carryforward_batch_v3.md), `scripts/distill/corral_astra_carryforward_batch.py` |
+| **FLORA baseline results (kept for reference)** | [FLORA TACC guide](docs/flora/flora_tacc.md), [FLORA results](docs/flora/flora_results.md), `docs/flora/experiments/` |
 
-Existing run documents are dated records. Their statements about queued jobs,
-approvals, and costs describe those runs, not a fresh authorization or current
-service state. Review the concrete recipe/job plan with the user before starting
-new training or submitting jobs. Repository cleanup does not start any jobs or
-teacher calls.
-
-Record the actual generating model from frozen requests and responses. Keep
-model identity, prompt versions, and source hashes with each dataset. A display
-name or video title does not change teacher provenance. Model agreement does not
-make outputs from two different teachers interchangeable.
+## Repository layout
 
 | Location | Contents |
 | --- | --- |
-| `scripts/distill/` | Teacher collection, trace validation, review, export, Qwen/Gemma SFT, scoring, and recipe orchestration |
-| `scripts/annotate/` | Labeling prompts, prompt experiments, human review, annotation comparison, and historical V8 release tools |
-| `scripts/analysis/` | Student/teacher evaluation, provenance audits, and annotated-video exports |
-| `scripts/tacc/` | OopsieData staging, FLORA baseline, and distillation job templates |
-| `configs/` | Versioned labeling and distillation recipes |
+| `scripts/tacc/qwen38_v3/` | Active Qwen3.8-27B v3 TACC data prep, diagnostic, and 3-arm SFT scripts |
+| `scripts/tacc/` | TACC connection/probe scripts, Qwen backbone timing, and FLORA baseline scripts |
+| `scripts/distill/` | Astra V8.2 labeling runners, frozen split generators, and local video review server |
+| `scripts/annotate/` | Authoritative V8.2 prompt (`prompts/rich_failure_v8_2.md`), preserved historical prompts, and shared runtime helpers |
+| `datasets/astra_v8_2_1000_v1/` | Portable Astra V8.2 1,000-episode label release, frozen splits, and blind challenge manifest |
 | `annotations/` | Markdown human reference notes |
-| `docs/` | Workflow guides and preserved labeling/evaluation evidence |
-| `outputs/` | Ignored local frozen runs, reviews, reports, media, and checkpoints |
+| `docs/` | Active guides (`qwen38_tacc_v3.md`, V8.2 labeling docs) and preserved FLORA baseline (`docs/flora/`) |
+| `outputs/` | Gitignored local runs, reviews, media, and checkpoints |
 
-Source, configurations, prompts, small provenance records, and human notes are
-committed. Credentials, environments, recordings, generated videos, model weights,
-and bulk run artifacts stay outside Git. A fresh clone needs the datasets and
-frozen runs named by its chosen guide; links into `outputs/` refer to local evidence.
-Retired release files and existing generated runs are preserved locally.
+## Provenance & job rules
 
-Create a Python environment and install dependencies for the workflow you need:
+- Confirm the concrete recipe and job plan before submitting new training jobs or teacher API calls.
+- Preserve actual teacher model identity from frozen requests/responses and keep the 200-episode test split sealed until a checkpoint passes the development gate.
+
+## Offline checks
 
 ```bash
-python -m venv .venv
-# Activate .venv using your platform's activation command.
-python -m pip install -r scripts/annotate/requirements-current-annotation.txt
-python -m unittest discover -s scripts/annotate -p 'test_batch_trajectories.py'
+python -m compileall -q scripts
+python scripts/tacc/qwen38_v3/test_v3.py -v
+python scripts/check_offline.py
 ```
-
-For Qwen/GPU dependencies use the [OopsieData setup](docs/oopsie_distillation.md)
-and `scripts/distill/requirements-oopsie.txt` or `requirements-recipes.txt`.
-For CPU-only source checks and the Linux/WSL offline suite, see the
-[script index](scripts/README.md). Tests use temporary fixtures; paid collection,
-training, and cluster submission are separate commands.
